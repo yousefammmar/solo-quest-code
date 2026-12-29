@@ -1,0 +1,78 @@
+name: solo_quest
+description: "Solo Quest: a personal daily planner with prayer times, quests and a companion."
+publish_to: 'none'
+version: 1.0.1+2
+
+environment:
+  sdk: ^3.13.5
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_riverpod: ^3.5.0
+  go_router: ^18.2.1
+  drift: ^2.36.0
+  drift_flutter: ^0.3.1
+  sqlite3: ^3.5.2
+  path_provider: ^2.1.7
+  path: ^1.9.1
+  flutter_local_notifications: ^23.2.0
+  timezone: ^0.11.2
+  flutter_timezone: ^5.1.1
+  adhan_dart: ^2.0.2
+  hijri: ^3.0.1
+  geolocator: ^14.2.0
+  flutter_compass: ^0.8.1
+  google_sign_in: ^7.2.0
+  http: ^1.7.0
+  home_widget: ^0.11.0
+  share_plus: ^13.3.1
+  url_launcher: ^6.3.3
+  permission_handler: ^13.1.1
+  audioplayers: ^6.8.1
+  firebase_core: ^5.3.0
+  firebase_auth: ^7.2.0
+  cloud_firestore: ^7.3.0
+  file_picker: ^13.6.3
+  intl: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.36.0
+  build_runner: ^2.17.2
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/companions/personal/
+    - assets/companions/luffy/
+    - assets/companions/goku/
+    - assets/companions/vegeta/
+    - assets/companions/zoro/
+    - assets/companions/jinwoo/
+    - assets/companions/ace/
+    - assets/companions/garou/
+    - assets/companions/mimosa/
+    - assets/companions/asta/
+    - assets/companions/yor/
+    - assets/companions/loid/
+    - assets/companions/anya/
+    - assets/companions/mikasa/
+    - assets/companions/eren/
+    - assets/sounds/
+  fonts:
+    - family: Fredoka
+      fonts:
+        - asset: assets/fonts/Fredoka.ttf
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito.ttf
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo.ttf

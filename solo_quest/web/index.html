@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Solo Quest, a personal daily planner.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Solo Quest">
+  <meta name="theme-color" content="#EBF5FF">
+  <!-- Nothing but the app itself, and fonts for emoji, may load. This also stops
+       Google's sign-in script, which this version does not use. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' blob: data:; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self' blob: data: https://fonts.gstatic.com; font-src 'self' data: blob: https://fonts.gstatic.com">
+  <title>Solo Quest</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="manifest" href="manifest.json">
+  <style>
+    html, body { margin: 0; height: 100%; background: #EBF5FF; }
+    #loading { position: fixed; inset: 0; margin: auto; width: 112px; height: 112px; border-radius: 26px; animation: pulse 1.4s ease-in-out infinite alternate; }
+    @keyframes pulse { to { opacity: .45; } }
+    @media (prefers-reduced-motion: reduce) { #loading { animation: none; } }
+    #install { box-sizing: border-box; min-height: 100%; max-width: 440px; margin: auto; padding: 40px 24px; font: 700 17px/1.5 ui-rounded, -apple-system, sans-serif; color: #1B2A41; text-align: center; }
+    #install img { width: 112px; border-radius: 26px; border: 2px solid #1B2A41; }
+    #install h1 { font-size: 28px; line-height: 1.25; margin: 16px 0 4px; }
+    #install p { margin: 0 0 18px; }
+    #install ol { margin: 0 0 18px; padding: 18px 18px 18px 0; padding-inline: 42px 18px; text-align: start; background: #fff; border: 2px solid #1B2A41; border-radius: 22px; }
+    #install li { padding: 6px 0; }
+    #install button { font: inherit; color: inherit; background: none; border: 0; padding: 14px; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main id="install" hidden></main>
+  <script>
+    (() => {
+      // ponytail: Safari reports this bar as 0 here, but every iPhone with a tall
+      // clock area (62 px on an iPhone 17, 20 on a Home-button one) has a 34 px one.
+      const bottom = () => (navigator.standalone && screen.height - innerHeight > 40 ? 34 : 0);
+      const color = (c) => {
+        document.documentElement.style.background = document.body.style.background = c;
+        document.querySelector('meta[name=theme-color]').content = c;
+      };
+      // iOS keeps the first colour it sees behind the clock, so start with the last one used.
+      const last = localStorage.getItem('color');
+      if (last && navigator.standalone) color(last);
+      window.soloQuest = { bottom, color: (c) => { color(c); localStorage.setItem('color', c); } };
+      const icon = Object.assign(new Image(112, 112), { id: 'loading', src: 'icon-180.png', alt: 'Solo Quest' });
+      addEventListener('flutter-first-frame', () => icon.remove());
+      const start = () => { document.body.append(icon); const s = document.createElement('script'); s.src = 'flutter_bootstrap.js'; document.body.append(s); };
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+      navigator.storage?.persist?.();
+      const iOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+      if (!iOS || navigator.standalone) return start();
+      // Safari and the Home Screen app keep separate data, so ask people to
+      // add it first instead of losing what they typed here.
+      const ar = navigator.language.startsWith('ar'), t = ar ? {
+        title: 'ثبّت Solo Quest', sub: 'أضفه إلى شاشتك الرئيسية ليعمل كتطبيق.',
+        steps: ['افتح هذه الصفحة في <b>Safari</b>.', 'اضغط <b>مشاركة</b>. إن لم تجدها فاضغط <b>•••</b> أولًا.', 'اختر <b>إضافة إلى الشاشة الرئيسية</b>، ثم <b>إضافة</b>. إن لم تجدها فاضغط <b>عرض المزيد</b> أولًا.', 'افتح Solo Quest من أيقونته الجديدة.'],
+        skip: 'جرّبه هنا فقط (لن تنتقل بياناتك)',
+      } : {
+        title: 'Install Solo Quest', sub: 'Add it to your Home Screen to use it like an app.',
+        steps: ['Open this page in <b>Safari</b>.', 'Tap <b>Share</b>. If you don’t see it, tap <b>•••</b> first.', 'Choose <b>Add to Home Screen</b>, then <b>Add</b>. If you don’t see it, tap <b>View More</b> first.', 'Open Solo Quest from its new icon.'],
+        skip: 'Just try it here (your data will not move)',
+      };
+      document.documentElement.lang = ar ? 'ar' : 'en';
+      const m = document.getElementById('install');
+      m.dir = ar ? 'rtl' : 'ltr';
+      m.innerHTML = `<img src="icon-180.png" alt=""><h1>${t.title}</h1><p>${t.sub}</p><ol>${t.steps.map((s) => `<li>${s}</li>`).join('')}</ol><button>${t.skip}</button>`;
+      m.hidden = false;
+      m.querySelector('button').onclick = () => { m.remove(); start(); };
+    })();
+  </script>
+</body>
+</html>

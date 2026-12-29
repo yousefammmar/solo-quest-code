@@ -1,0 +1,1888 @@
+{
+ "@@locale": "en",
+ "accuracy": "Accuracy about {n}°.",
+ "@accuracy": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "achievements": "Achievements",
+ "add": "Add",
+ "addAQuest": "Add a quest",
+ "addBoss": "Add a boss quest",
+ "addGlass": "Add a glass",
+ "addHabit": "Add habit",
+ "addMl": "Add {n} ml",
+ "@addMl": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "addOne": "Add one",
+ "addQuest": "Add quest",
+ "addQuestsToCalendar": "Add quests to calendar",
+ "addSmallTask": "Add a small task",
+ "addStep": "Add step",
+ "addToCalendar": "Add to Google Calendar",
+ "addWeekly": "Add a weekly quest",
+ "addWidget": "Add the {s} widget",
+ "@addWidget": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "addWorkout": "Add workout",
+ "adhanNote": "Notification sounds are short. Longer recordings play only while the app is open.",
+ "adhanOrSilent": "Adhan or silent alert",
+ "adhanSound": "Adhan sound",
+ "adjustByHand": "Adjust times by hand",
+ "adjustNote": "Move a prayer by a few minutes to match your mosque.",
+ "adjusted": "Adjusted",
+ "alert": "Alert",
+ "allChests": "All chests open",
+ "allDay": "All day",
+ "allQuiet": "All quiet",
+ "allQuietBody": "New reminders will show up here.",
+ "allowExact": "Allow exact alarms",
+ "allowNotifications": "Allow notifications",
+ "amountOf": "{s} of {u} {v}",
+ "@amountOf": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   },
+   "v": {
+    "type": "String"
+   }
+  }
+ },
+ "any": "Any",
+ "anytime": "Anytime",
+ "archive": "Archive",
+ "archived": "Archived",
+ "archivedToast": "Quest archived",
+ "asr": "Asr",
+ "asrTime": "Asr time",
+ "atTime": "At the time",
+ "atTimeYouSet": "At the time you set",
+ "automatic": "Automatic",
+ "back": "Back",
+ "backToToday": "Back to today",
+ "backUpNow": "Back up now",
+ "backUpProgress": "Back up quests and progress",
+ "backedUpAt": "Backed up {s}",
+ "@backedUpAt": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "backedUpList": "Quests, habits, training, water and progress",
+ "backedUpTitle": "What is backed up",
+ "backgrounds": "Backgrounds",
+ "backup": "Backup",
+ "backupDone": "Backup saved",
+ "backupFailed": "The backup did not finish",
+ "backupFound": "A backup already exists",
+ "backupFoundBody": "Choose what to do with it. Nothing on this phone is removed.",
+ "backupNotConfigured": "Google sign-in is not set up in this build. Everything works offline and stays on this phone.",
+ "badgeBookworm": "Bookworm",
+ "badgeBoss": "Boss slayer",
+ "badgeDiver": "Deep diver",
+ "badgeIron": "Iron will",
+ "badgeRiser": "Early riser",
+ "badgeStreak": "Nine day streak",
+ "badgeWater": "Well watered",
+ "batterySaver": "Battery saver",
+ "batterySaverSub": "Scenery moves at 30 FPS",
+ "body": "Body",
+ "boss": "Boss",
+ "bossQuest": "Boss quest",
+ "bossQuests": "Boss quests",
+ "breakN": "Break {n}",
+ "@breakN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "break_": "Break",
+ "calcMethod": "Calculation method",
+ "calendars": "Calendars",
+ "calibrate": "Move your phone in a figure eight to calibrate the compass.",
+ "canIRemind": "Can I remind you?",
+ "canIRemindBody": "I only tap you for prayer, quests and water. You can turn off each one later.",
+ "cancel": "Cancel",
+ "cancelSession": "Cancel session",
+ "cancelSessionBody": "This session will not count.",
+ "cannotRemind": "I cannot remind you",
+ "cannotRemindBody": "Notifications are turned off for Solo Quest. Prayer and quest reminders will not arrive until you turn them on.",
+ "change": "Change",
+ "changeAlert": "Change alert",
+ "changeCompanion": "Change companion",
+ "changeLater": "You can change later",
+ "changedTwice": "Changed in both places",
+ "changesWaiting": "{n, plural, =1{1 change waiting} other{{n} changes waiting}}",
+ "@changesWaiting": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "channelFocus": "Focus sessions",
+ "channelHabits": "Habits",
+ "channelPrayer": "Prayer times",
+ "channelQuests": "Quests",
+ "channelReflection": "End of day",
+ "channelTraining": "Training",
+ "channelWater": "Water",
+ "character": "Character",
+ "chestAt": "Chest at LV {n}",
+ "@chestAt": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "chooseCompanion": "Choose your companion",
+ "chooseLocation": "Choose location",
+ "chooseRecording": "Choose a recording",
+ "chosenByHand": "Chosen by hand",
+ "chosenDays": "Chosen days",
+ "cityByHand": "Choose city by hand",
+ "cityName": "City",
+ "clearAll": "Clear all",
+ "clearAllBody": "This empties the list. Upcoming reminders stay scheduled.",
+ "cloudDeleteFailed": "The online backup could not be deleted. Nothing was removed. Please try again online.",
+ "collection": "Collection",
+ "coloursFollow": "Colours and scenery follow",
+ "common": "Common",
+ "companionLabel": "{s}, {u}",
+ "@companionLabel": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   }
+  }
+ },
+ "completeNamed": "Complete {s}",
+ "@completeNamed": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "completeQuest": "Complete quest",
+ "conflictBody": "This quest changed here and in Google Calendar. Which one should stay?",
+ "connectGoogle": "Connect Google",
+ "connectGoogleCalendar": "Connect Google Calendar",
+ "connectLater": "Connect Google Calendar later",
+ "connected": "Connected",
+ "connectionAndSync": "Connection and sync",
+ "continueGoogle": "Continue with Google",
+ "continueWithout": "Continue without reminders",
+ "continue_": "Continue",
+ "countOf": "{n} of {m}",
+ "@countOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "cre": "CRE",
+ "createProfile": "Create your profile",
+ "creativity": "Creativity",
+ "credits": "Solo Quest is a personal planner. Companion characters belong to their owners, who are not connected to this app.",
+ "custom": "Custom",
+ "daily": "Daily",
+ "dailyGoal": "Daily goal",
+ "dailyQuest": "Daily quest",
+ "dailyQuests": "Daily quests",
+ "dailySummary": "Daily summary",
+ "darkMode": "Dark mode",
+ "date": "Date",
+ "day": "Day",
+ "dayStreak": "Day streak",
+ "days": "Days",
+ "daysBefore": "{n, plural, =1{1 day before} other{{n} days before}}",
+ "@daysBefore": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "daysLeft": "{n, plural, =0{Last day} =1{1 day left} other{{n} days left}}",
+ "@daysLeft": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "deadline": "Deadline",
+ "deadlineOn": "Deadline {s}",
+ "@deadlineOn": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "defeated": "Defeated",
+ "degFromNorth": "{n}° from north",
+ "@degFromNorth": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "delete": "Delete",
+ "deleteAllBody": "This removes every quest, log, journal entry and setting from this phone. It cannot be undone.",
+ "deleteCloudToo": "Your online backup is deleted too.",
+ "deleteEverything": "Delete account and data",
+ "deleteHabitBody": "Its history is deleted too. XP you earned stays.",
+ "deleteHabitTitle": "Delete this habit?",
+ "deleteQuestBody": "This cannot be undone. XP you earned stays.",
+ "deleteQuestTitle": "Delete this quest?",
+ "deleteSeriesBody": "Every repeat is deleted. XP you earned stays.",
+ "deleteWord": "delete",
+ "deleteWorkoutTitle": "Delete this workout?",
+ "deliveryNote": "Your phone decides the exact delivery. Battery settings can delay alerts.",
+ "description": "Description",
+ "dhuhr": "Dhuhr",
+ "difficulty": "Difficulty",
+ "dis": "DIS",
+ "discipline": "Discipline",
+ "disconnect": "Disconnect",
+ "disconnectBody": "Imported events leave this phone. Your quests stay, and events already in Google Calendar are not deleted.",
+ "disconnectTitle": "Disconnect Google Calendar?",
+ "done": "Done",
+ "doneAt": "Done at {s}",
+ "@doneAt": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "doneQuests": "Finished quests",
+ "doneToGo": "{n} done, {m} to go",
+ "@doneToGo": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "dragHint": "Hold and drag a task here to move it",
+ "dueOn": "Due {s}",
+ "@dueOn": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "duration": "Duration",
+ "eachPrayer": "Each prayer has its own setting",
+ "earlier": "{s} one minute earlier",
+ "@earlier": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "earlierEntries": "Earlier",
+ "earnedOf": "{n} of {m} earned",
+ "@earnedOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "earnedOn": "Earned on {s}",
+ "@earnedOn": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "easy": "Easy",
+ "edit": "Edit",
+ "editHabit": "Edit habit",
+ "editOrDelete": "Edit or delete",
+ "editQuest": "Edit quest",
+ "editWhich": "Change which days?",
+ "editWhichNote": "This quest repeats.",
+ "editWorkout": "Edit workout",
+ "effortAdded": "Your effort added up.",
+ "endOfDay": "End of day",
+ "endOfTheDay": "End of the day",
+ "enterCoordinates": "Enter coordinates",
+ "enterCoordinatesSub": "For places that are not listed",
+ "entrySaved": "Entry saved",
+ "epic": "Epic",
+ "eventReadOnly": "From {s}. Change it in Google Calendar.",
+ "@eventReadOnly": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "events": "Events",
+ "everyDay": "Every day",
+ "everyDays": "{n, plural, =1{Every day} other{Every {n} days}}",
+ "@everyDays": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "everyFewDays": "Every few days",
+ "everyMinutes": "Every {s}",
+ "@everyMinutes": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "everyMonth": "Every month",
+ "everyMonths": "{n, plural, =1{Every month} other{Every {n} months}}",
+ "@everyMonths": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "everyWeek": "Every week",
+ "everyWeeks": "{n, plural, =1{Every week} other{Every {n} weeks}}",
+ "@everyWeeks": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "exercise": "Exercise",
+ "exitFull": "Exit full screen",
+ "exportAction": "Create file",
+ "exportBody": "The file includes your journal and prayer log. Share it only with people you trust.",
+ "exportData": "Export my data",
+ "exportFirst": "Export my data first",
+ "exportOffHint": "Turn on calendar export in Google Calendar settings first.",
+ "facingQibla": "You are facing the Qibla",
+ "fajr": "Fajr",
+ "filter": "Filter",
+ "find": "Find",
+ "finish": "Finish",
+ "finishSetup": "Finish setup",
+ "finished": "Finished",
+ "finishedOf": "You finished {n} of {m} quests.",
+ "@finishedOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "fitness": "Fitness",
+ "foc": "FOC",
+ "focus": "Focus",
+ "focusMinutes": "Focus minutes",
+ "focusN": "Focus {n}",
+ "@focusN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "focusXp": "+{n} focus XP",
+ "@focusXp": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "followPhone": "Follow phone appearance",
+ "followTime": "Follow time of day",
+ "followTimeSub": "Scenery light changes from morning to night",
+ "followsPhone": "Follows phone",
+ "forInformation": "For information",
+ "foundAuto": "Found automatically",
+ "fourDesigns": "Four designs",
+ "fourThings": "Four things to know",
+ "freeDay": "A free day",
+ "from": "From",
+ "fromTo": "{s} to {u}",
+ "@fromTo": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   }
+  }
+ },
+ "fullScreen": "Full screen",
+ "getStarted": "Get started",
+ "glass": "Glass size",
+ "glassSize": "One glass is {n} ml",
+ "@glassSize": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "goalBosses": "{n} of {m} boss quests",
+ "@goalBosses": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalFocus": "{n} of {m} focus sessions",
+ "@goalFocus": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalJournal": "{n} of {m} journal days",
+ "@goalJournal": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalLevel": "Level {n}",
+ "@goalLevel": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "goalMornings": "{n} of {m} early mornings",
+ "@goalMornings": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalPages": "{n} of {m} pages",
+ "@goalPages": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalQuests": "{n} of {m} quests",
+ "@goalQuests": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalSkill": "{s} {n} of {m}",
+ "@goalSkill": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalStreak": "{n} of {m} days in a row",
+ "@goalStreak": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalWaterDays": "{n} of {m} full water days",
+ "@goalWaterDays": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goalWorkouts": "{n} of {m} workouts",
+ "@goalWorkouts": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "goodAfternoon": "Good afternoon",
+ "goodDay": "A good day",
+ "goodEvening": "Good evening",
+ "goodMorning": "Good morning",
+ "goodNight": "Good night",
+ "googleCalendar": "Google Calendar",
+ "googleNotConfigured": "Google Calendar is not set up in this build.",
+ "greetName": "{s}, {u}!",
+ "@greetName": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   }
+  }
+ },
+ "growFirst": "What do you want to grow first?",
+ "habitReminderBody": "A small step counts.",
+ "habits": "Habits",
+ "hanafi": "Hanafi",
+ "haptics": "Haptics",
+ "hard": "Hard",
+ "haveAccount": "I already have an account",
+ "health": "Health",
+ "hero": "Hero",
+ "high": "High",
+ "highLatitude": "High latitude rule",
+ "highLatitudeNote": "Used where twilight lasts all night.",
+ "hijriAdjust": "Hijri date adjustment",
+ "history": "History",
+ "historyStays": "Your history stays.",
+ "holdFlat": "Hold your phone flat and away from metal.",
+ "holdToAdd": "Hold your home screen to add one.",
+ "homeWidgets": "Home screen widgets",
+ "hoursBefore": "{n, plural, =1{1 hour before} other{{n} hours before}}",
+ "@hoursBefore": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "how1": "Write your quests",
+ "how1Sub": "Tasks, lectures, training and habits",
+ "how2": "Keep prayer first",
+ "how2Sub": "Times for your city, with quiet reminders",
+ "how3": "Look after yourself",
+ "how3Sub": "Water, training, rest and focus",
+ "how4": "Watch yourself grow",
+ "how4Sub": "Finished work earns XP and levels",
+ "howItWorks": "How it works",
+ "howOften": "How often",
+ "howWasToday": "How was today?",
+ "ideaMeditation": "Meditation",
+ "ideaProgramming": "Programming",
+ "ideaReading": "Reading",
+ "ideaSleep": "Sleep early",
+ "ideaStudying": "Studying",
+ "ideaWalking": "Walking",
+ "ideas": "Tap to add",
+ "inSpan": "in {s}",
+ "@inSpan": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "inexactBody": "Your phone may deliver prayer alerts a few minutes late until you allow exact alarms.",
+ "inexactTitle": "Exact alarms are off",
+ "int_": "INT",
+ "intelligence": "Intelligence",
+ "intelligenceTree": "Intelligence skill tree",
+ "inventory": "Inventory",
+ "inventorySub": "Items, outfits and places",
+ "isha": "Isha",
+ "itemCape": "Guild cape",
+ "itemFlame": "Streak flame",
+ "itemFlask": "Flask",
+ "itemHourglass": "Hourglass",
+ "itemTome": "Study tome",
+ "itemWeights": "Iron weights",
+ "items": "Items",
+ "itemsEquipped": "{n, plural, =0{Nothing equipped} =1{1 item equipped} other{{n} items equipped}}",
+ "@itemsEquipped": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "journal": "Journal",
+ "keepMine": "Keep mine",
+ "keepSafe": "Keep your progress safe",
+ "keepSafeBody": "Sign in once and your quests, levels and stickers follow you to a new phone.",
+ "keepTitle": "Keep my old title",
+ "language": "Language",
+ "last7": "Last 7 days",
+ "latAngle": "Twilight angle",
+ "latMiddle": "Middle of the night",
+ "latSeventh": "Seventh of the night",
+ "later": "{s} one minute later",
+ "@later": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "latitude": "Latitude",
+ "legend": "Legend",
+ "legendary": "Legendary",
+ "less": "Less",
+ "levelN": "Level {n}",
+ "@levelN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "levelReached": "Level {n}!",
+ "@levelReached": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "levelSummary": "Level {n}, {m} of {k} XP, {j} day streak",
+ "@levelSummary": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   },
+   "k": {
+    "type": "int"
+   },
+   "j": {
+    "type": "int"
+   }
+  }
+ },
+ "licenses": "Licenses",
+ "litreUnit": "L",
+ "loadingDay": "Loading your day",
+ "location": "Location",
+ "locationBlocked": "Location is blocked. You can allow it in phone settings or choose a city.",
+ "locationDenied": "Location was not allowed. Choose your city instead.",
+ "locationFailed": "I could not find you. Choose your city instead.",
+ "locationOff": "Location is turned off on this phone.",
+ "locationPrivacy": "Your location stays on this phone.",
+ "locationSetup": "Location and prayer",
+ "locationWhy": "Needed for prayer times and Qibla",
+ "locked": "Locked",
+ "logPrayer": "{s} prayed",
+ "@logPrayer": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "logRest": "Log a rest day",
+ "longBreak": "Long break",
+ "longN": "Long {n}",
+ "@longN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "longitude": "Longitude",
+ "low": "Low",
+ "lv": "LV {n}",
+ "@lv": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "maghrib": "Maghrib",
+ "mainQuest": "Main quest",
+ "makeQuest": "Add it as tomorrow's quest",
+ "markAllRead": "Mark all as read",
+ "markDone": "Done",
+ "matchesTheme": "Matches theme",
+ "mealBreak": "Meal break",
+ "medium": "Medium",
+ "mergeBackup": "Bring it into this phone",
+ "methodDubai": "Dubai",
+ "methodEgypt": "Egyptian Survey Authority",
+ "methodIsna": "North America (ISNA)",
+ "methodJordan": "Jordan",
+ "methodJordanSub": "18° and 18°, Maghrib +5 min",
+ "methodKarachi": "Karachi",
+ "methodKuwait": "Kuwait",
+ "methodMoon": "Moonsighting Committee",
+ "methodMwl": "Muslim World League",
+ "methodNote": "These are calculated times. Compare them with your mosque and adjust by hand if needed.",
+ "methodQatar": "Qatar",
+ "methodSingapore": "Singapore",
+ "methodTurkiye": "Türkiye",
+ "methodUmm": "Umm al-Qura",
+ "minBefore": "{n} min before",
+ "@minBefore": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "minEarly": "{n} min early",
+ "@minEarly": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "mind": "Mind",
+ "minutes": "minutes",
+ "minutesN": "{n, plural, =1{1 minute} other{{n} minutes}}",
+ "@minutesN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "minutesOf": "{n} of {m} min",
+ "@minutesOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "minutesThisWeek": "Minutes this week",
+ "minutesToday": "{n} of {m} minutes today",
+ "@minutesToday": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "ml": "ml",
+ "month": "Month",
+ "moodGreat": "Great",
+ "moodOkay": "Okay",
+ "moodRough": "Rough",
+ "moodTired": "Tired",
+ "moodsN": "{n} moods",
+ "@moodsN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "more": "More",
+ "moreCompanions": "More companions",
+ "moreForToday": "More for today",
+ "moreMethods": "More methods",
+ "motion": "Scenery motion",
+ "motionBalanced": "Balanced · 40 FPS",
+ "motionReduced": "Reduced",
+ "motionSaver": "Battery saver · 30 FPS",
+ "move": "Move",
+ "moveDown": "Move down",
+ "moveUp": "Move up",
+ "movedLater": "Moved to later",
+ "movedTo": "Moved to {s}",
+ "@movedTo": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "myCharacter": "My character",
+ "myLocation": "My location",
+ "myProgress": "My progress",
+ "noChange": "No change",
+ "nDays": "{n, plural, =1{1 day} other{{n} days}}",
+ "@nDays": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "nItems": "{n, plural, =0{nothing planned} =1{1 item} other{{n} items}}",
+ "@nItems": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "nNew": "{n, plural, =0{Nothing new} other{{n} new}}",
+ "@nNew": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "name": "Name",
+ "nameHint": "What should I call you?",
+ "navCalendar": "Calendar",
+ "navHero": "Hero",
+ "navHome": "Home",
+ "navPrayer": "Prayer",
+ "navQuests": "Quests",
+ "needName": "Please add a name.",
+ "never": "Never",
+ "newDay": "New day",
+ "newQuest": "New quest",
+ "newRewards": "New rewards",
+ "newTitle": "New title: {s}",
+ "@newTitle": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "newUnlock": "Something new is yours",
+ "next": "Next",
+ "nextNode": "Next: {s}",
+ "@nextNode": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "nextPrayer": "Next prayer",
+ "nextUp": "Next up",
+ "nextWeek": "Next week",
+ "nice": "Nice!",
+ "noBoss": "No boss quest yet",
+ "noCompass": "No compass found",
+ "noCompassHelp": "The Qibla is {n}° clockwise from true north.",
+ "@noCompassHelp": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "noMatch": "Nothing matches",
+ "noPenalty": "No penalty",
+ "noQuestsYet": "No quests yet",
+ "noStickers": "Your first sticker is one quest away.",
+ "noTime": "No time",
+ "noTimeYet": "Finish a focus session, a workout or a quest to see this.",
+ "noTraining": "Nothing planned. Start a workout or add one to your week.",
+ "noWaterYet": "No water logged yet today.",
+ "noWeekly": "No weekly quests yet",
+ "nodeArtist": "Artist",
+ "nodeAthlete": "Athlete",
+ "nodeCreator": "Creator",
+ "nodeDeepWork": "Deep work",
+ "nodeDevoted": "Devoted",
+ "nodeFriendly": "Friendly",
+ "nodeHelper": "Helper",
+ "nodeHydrated": "Hydrated",
+ "nodeLeader": "Leader",
+ "nodeLegend": "Legend",
+ "nodeLifter": "Lifter",
+ "nodeMaster": "Master",
+ "nodeMover": "Mover",
+ "nodeNightOwl": "Night owl",
+ "nodeReader": "Reader",
+ "nodeReflective": "Reflective",
+ "nodeResearcher": "Researcher",
+ "nodeSage": "Sage",
+ "nodeScholar": "Scholar",
+ "nodeSpring": "Spring",
+ "nodeStarter": "Starter",
+ "nodeSteady": "Steady",
+ "nodeStoryteller": "Storyteller",
+ "nodeTitan": "Titan",
+ "none": "None",
+ "noneDone": "Finished quests will rest here",
+ "noneToday": "Nothing for today",
+ "normal": "Normal",
+ "notBackedUp": "Only on this phone",
+ "notConnected": "Not connected",
+ "notNow": "Not now",
+ "notSet": "Not set",
+ "notSyncedYet": "Not synced yet",
+ "notToday": "Other days",
+ "nothingEquipped": "Unlock items in the skill tree, then equip them.",
+ "nothingPlanned": "Nothing was planned today.",
+ "nothingScheduled": "No prayer alerts are scheduled.",
+ "nothingWaiting": "Nothing is waiting",
+ "notifications": "Notifications",
+ "notificationsNew": "Notifications, new",
+ "numberRange": "Enter a number from {n} to {m}",
+ "@numberRange": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "ofGoal": "of {s} {u}",
+ "@ofGoal": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   }
+  }
+ },
+ "off": "Off",
+ "offline": "Offline",
+ "onPhoneOnly": "On this phone only",
+ "onThisPhone": "On this phone",
+ "onTime": "On time",
+ "onlyThisDay": "Only this day",
+ "open": "Open",
+ "openChest": "Open chest",
+ "openPhoneSettings": "Open phone settings",
+ "optional": "Optional",
+ "outfitEveryday": "Everyday",
+ "outfitFestive": "Festive",
+ "outfitGolden": "Golden",
+ "outfitNote": "Outfits add a glow behind your companion. The character stays the same.",
+ "outfitReward": "{s} outfit",
+ "@outfitReward": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "outfitRoyal": "Royal",
+ "outfitShadow": "Shadow",
+ "outfitSilver": "Level 20",
+ "outfitTraining": "Training",
+ "outfits": "Outfits",
+ "overdue": "Still open",
+ "ownCalendarOnly": "Only to a separate Solo Quest calendar",
+ "ownRecording": "My recording",
+ "owned": "Owned",
+ "pagesRead": "{n, plural, =1{1 page read} other{{n} pages read}}",
+ "@pagesRead": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "pause": "Pause",
+ "personal": "Personal",
+ "phoneLanguage": "Phone language",
+ "pickDate": "Pick a date",
+ "pickDateTime": "Pick a date and time",
+ "pickTime": "Pick a time",
+ "placeAuto": "{s} · automatic",
+ "@placeAuto": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "placeGarden": "Garden",
+ "placeNight": "Night",
+ "placeParty": "Party",
+ "placeSky": "Sky",
+ "placeSummit": "Summit",
+ "places": "Places",
+ "playRecording": "Play recording",
+ "poseBottle": "Holding a bottle",
+ "poseCelebrating": "Celebrating",
+ "poseChecklist": "Holding a checklist",
+ "poseClock": "Holding a clock",
+ "poseDrinking": "Drinking water",
+ "poseEating": "Eating",
+ "poseEncouraging": "Encouraging",
+ "poseExcited": "Excited",
+ "poseExercising": "Exercising",
+ "poseHappy": "Happy",
+ "poseOnCard": "On a task card",
+ "posePeeking": "Peeking",
+ "poseReading": "Reading",
+ "poseRelaxing": "Relaxing",
+ "poseRunning": "Running",
+ "poseSleeping": "Sleeping",
+ "poseStudying": "Studying",
+ "poseThinking": "Thinking",
+ "poseWaking": "Waking up",
+ "prayer": "Prayer",
+ "prayerAndLocation": "Prayer and location",
+ "prayerNeedsPlace": "Choose your city to see prayer times.",
+ "prayerReminders": "Prayer reminders",
+ "prayerSoon": "{s} in {n} minutes",
+ "@prayerSoon": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "prayerTimes": "Prayer times",
+ "previous": "Previous",
+ "priority": "Priority",
+ "privateLog": "Private prayer log",
+ "privateLogSub": "Only you can see it. No points.",
+ "privatePreviews": "Private previews",
+ "privatePreviewsSub": "Hide details on the lock screen",
+ "privateToYou": "Private to you",
+ "profile": "Profile",
+ "profileAndCompanion": "Profile and companion",
+ "progressSaved": "Saved, {n} of {m}",
+ "@progressSaved": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "progressStays": "Your progress stays the same",
+ "qibla": "Qibla",
+ "qiblaBearing": "Qibla is at {n}° from north",
+ "@qiblaBearing": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "quest": "Quest",
+ "questAt": "{s} at {u}",
+ "@questAt": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   }
+  }
+ },
+ "questDetails": "Quest details",
+ "questDoneXp": "Quest done, +{n} XP",
+ "@questDoneXp": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "questGone": "This quest is gone",
+ "questGoneBody": "It was deleted or moved.",
+ "questReminderBody": "Your quest is waiting.",
+ "quickAdd": "Quick add task",
+ "quietDay": "A quiet day",
+ "quietHours": "Quiet hours",
+ "quietNote": "Everything except prayer stays silent",
+ "range": "{s} to {u}",
+ "@range": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   }
+  }
+ },
+ "rankBright": "Bright {s}",
+ "@rankBright": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankCurious": "Curious {s}",
+ "@rankCurious": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankDevoted": "Devoted {s}",
+ "@rankDevoted": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankGrand": "Grand {s}",
+ "@rankGrand": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankLegendary": "Legendary {s}",
+ "@rankLegendary": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankMaster": "Master {s}",
+ "@rankMaster": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankMythic": "Mythic {s}",
+ "@rankMythic": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankN": "Rank {s}",
+ "@rankN": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankNew": "New {s}",
+ "@rankNew": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankShort": "{s} Rank",
+ "@rankShort": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rankSteady": "Steady {s}",
+ "@rankSteady": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "rare": "Rare",
+ "reactWith": "React with {s}",
+ "@reactWith": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "readEvents": "Read events",
+ "reading": "Reading",
+ "reduceMotion": "Reduce motion",
+ "reflectionReminderBody": "Two minutes to close the day.",
+ "reflectionTitle": "How was today?",
+ "reminder": "Reminder",
+ "reminderBeforePrayer": "Reminder before prayer",
+ "reminderNeedsTime": "Reminders need a time.",
+ "reminders": "Reminders",
+ "remindersOff": "Reminders are off",
+ "remindersOffBanner": "Notifications are off, so reminders will not arrive. Tap to fix.",
+ "removeNamed": "Remove {s}",
+ "@removeNamed": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "removeStep": "Remove step {n}",
+ "@removeStep": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "removed": "Removed",
+ "renewBody": "Open the app so the next days can be scheduled.",
+ "renewTitle": "Prayer alerts need a refresh",
+ "reorder": "Reorder",
+ "repeat": "Repeat",
+ "repeatsShort": "repeats",
+ "replaceBackup": "Replace it with this phone",
+ "replaceSession": "Start a new session?",
+ "replaceSessionBody": "The running session will be cancelled.",
+ "rest": "Rest",
+ "restCounts": "Rest keeps your streak",
+ "restDay": "Rest day",
+ "restLogged": "Rest day logged. Your streak is safe.",
+ "restore": "Bring in the backup",
+ "restored": "Backup brought in",
+ "resume": "Resume",
+ "room": "Room",
+ "save": "Save",
+ "saveEntry": "Save entry",
+ "saveFailed": "That did not save. Please try again.",
+ "saveQuest": "Save quest",
+ "savedNoReminder": "Saved. The reminder time has already passed.",
+ "savedOnPhone": "Your work is saved on this phone. Please try again.",
+ "sayDone": "Nice work. That one is done.",
+ "sayEmpty": "What shall we plan today?",
+ "sayFocus": "Deep breath. We are focusing.",
+ "sayMeal": "Enjoy your meal. You earned it.",
+ "sayMilestone": "All done. What a day!",
+ "sayMorning": "Ready for today's adventure?",
+ "sayMove": "Moving feels good.",
+ "sayNight": "Time to rest. See you tomorrow.",
+ "sayPending": "Small steps. Pick one quest.",
+ "sayPlan": "Here is the plan for today.",
+ "sayReading": "One more page?",
+ "saySoon": "Something starts soon.",
+ "sayThemeCloud": "Let's make today count.",
+ "sayThemeGarden": "Slow and steady today.",
+ "sayThemeNight": "A calm evening for small quests.",
+ "sayThemePastel": "Something good is coming.",
+ "sayThemeSummit": "One more step up.",
+ "sayThirsty": "A glass of water would help.",
+ "sayUnlock": "Something new is yours!",
+ "sayWater": "Refreshing. Keep going.",
+ "scenery": "Scenery",
+ "scenerySub": "Pick a place without changing colours",
+ "schedule": "Schedule",
+ "scheduledThrough": "Scheduled through {s}",
+ "@scheduledThrough": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "search": "Search",
+ "searchCity": "Search for a city",
+ "seeAll": "See all",
+ "seeLectures": "See lectures and meetings next to your quests.",
+ "selected": "Selected",
+ "sessionDoneBody": "Take a short break.",
+ "sessionDoneTitle": "Session finished",
+ "sessionOf": "Session {n} of {m}",
+ "@sessionOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "sessionsToday": "Today: {n, plural, =1{1 session} other{{n} sessions}} · {m} minutes",
+ "@sessionsToday": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "setLocation": "Set location",
+ "setLocationHint": "Prayer times need your city",
+ "settings": "Settings",
+ "shortBreak": "Short break",
+ "shortMin": "{n} min",
+ "@shortMin": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "showPrayerMarkers": "Show prayer markers",
+ "signInAgain": "Please sign in again.",
+ "silent": "Silent",
+ "skill": "Skill",
+ "skillGrew": "{s} grew",
+ "@skillGrew": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "skillTree": "Skill tree",
+ "skills": "Skills",
+ "skillsGrew": "Your skills grew",
+ "skip": "Skip",
+ "skipOnce": "Skip this day",
+ "skipTonight": "Skip tonight",
+ "sleepNote": "Your companion wakes and sleeps with you.",
+ "sleepTime": "Sleep time",
+ "smallAndSteady": "Small and steady",
+ "smallSteps": "Small steps add up",
+ "snooze": "Snooze 10 min",
+ "soc": "SOC",
+ "social": "Social",
+ "socialTree": "Social",
+ "softChime": "Soft chime",
+ "somethingWrong": "Something went wrong",
+ "sound": "Sound",
+ "soundNight": "Night air",
+ "soundNote": "Sounds play while the app is open.",
+ "soundRain": "Soft rain",
+ "spanHourMin": "{m, plural, =0{{n} h} other{{n} h {m} min}}",
+ "@spanHourMin": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "spanMin": "{n} min",
+ "@spanMin": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "spirit": "Spirit",
+ "standard": "Standard",
+ "standardAlert": "Phone alert sound",
+ "start": "Start",
+ "startFailed": "Solo Quest could not open its data. Nothing was deleted.",
+ "startFocus": "Start focus",
+ "startWorkout": "Start workout",
+ "statistics": "Statistics",
+ "staysList": "Settings, journal, prayer log and imported calendar events",
+ "staysTitle": "What stays on this phone",
+ "step": "Step",
+ "stepN": "Step {n}",
+ "@stepN": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "stepOf": "Step {n} of {m}",
+ "@stepOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "stepsDone": "{n} of {m} steps done",
+ "@stepsDone": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "stepsOf": "{n} of {m} steps",
+ "@stepsOf": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "stickerReactions": "Sticker reactions",
+ "stickerReward": "{s} sticker",
+ "@stickerReward": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "stickersUnlocked": "{n} of {m} unlocked by your own progress",
+ "@stickersUnlocked": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "stillOpen": "Still open",
+ "stillTime": "Still time for this",
+ "str": "STR",
+ "streak": "Streak",
+ "streakDays": "{n, plural, =1{1 day streak} other{{n} day streak}}",
+ "@streakDays": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "strength": "Strength",
+ "stretch": "Stretch",
+ "study": "Study",
+ "subtasks": "Subtasks",
+ "sunrise": "Sunrise",
+ "sync": "Sync",
+ "syncFailed": "Sync failed",
+ "syncNow": "Sync now",
+ "syncProblem": "Sync needs attention",
+ "syncedAgo": "{n, plural, =1{Synced 1 minute ago} other{Synced {n} minutes ago}}",
+ "@syncedAgo": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "syncedAt": "Last synced at {s}",
+ "@syncedAt": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "syncedNow": "Synced just now",
+ "syncing": "Syncing",
+ "tagline": "Level up your life, one quest at a time.",
+ "tapToMove": "Tap to move it",
+ "target": "Target",
+ "taskName": "Task name",
+ "taskNameHint": "What do you want to do?",
+ "testBody": "This is how a reminder looks.",
+ "testFailed": "The test could not be sent. Check notification permission.",
+ "testReminder": "Send a test reminder",
+ "testSent": "Test sent",
+ "testTitle": "Test reminder",
+ "theme": "Theme",
+ "themeCloud": "Cloud Quest",
+ "themeGarden": "Quiet Garden",
+ "themeNight": "Violet Night",
+ "themePastel": "Pastel Party",
+ "themeSummit": "Summit Hero",
+ "thisAndFuture": "This day and later",
+ "thisWeek": "This week",
+ "time": "Time",
+ "timeLeft": "{s} left",
+ "@timeLeft": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "timesNeeded": "Times needed",
+ "title": "Title",
+ "titleIs": "Title: {s}",
+ "@titleIs": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "toImprove": "What could go better",
+ "today": "Today",
+ "tomorrow": "Tomorrow",
+ "tomorrowReady": "Tomorrow's first quest is ready",
+ "topThree": "Top three",
+ "topThreeEmpty": "Your three most important quests will show here.",
+ "topTomorrow": "Most important for tomorrow",
+ "training": "Training",
+ "trainingReminderBody": "Starts at {s}",
+ "@trainingReminderBody": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "treasureChest": "Treasure chest",
+ "treeDone": "This tree is complete",
+ "treeDoneBody": "Every skill here is yours.",
+ "tryAgain": "Try again",
+ "turnUntilUp": "Turn until the arrow points up",
+ "typeToDelete": "Type “{s}” to confirm",
+ "@typeToDelete": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "undo": "Undo",
+ "undoLast": "Undo last",
+ "undoNamed": "Undo {s}",
+ "@undoNamed": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "unit": "Unit",
+ "unitBefore23": "Before 23:00",
+ "unitHint": "pages, minutes, steps",
+ "unitHours": "hours",
+ "unitPages": "pages",
+ "unitSteps": "steps",
+ "unlockCount": "{n, plural, =1{1 new unlock} other{{n} new unlocks}}",
+ "@unlockCount": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "unlocked": "Unlocked",
+ "unlocksAt": "Unlocks at {s}",
+ "@unlocksAt": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "unlocksItem": "Unlocks {s}",
+ "@unlocksItem": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "unlocksWith": "Unlock {s} in the skill tree",
+ "@unlocksWith": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "until": "Until",
+ "upcoming": "Upcoming",
+ "useGoogles": "Use Google's",
+ "useMyLocation": "Use my location",
+ "useReaction": "Use as reaction",
+ "useWithout": "Use without an account",
+ "usesPhoneZone": "Times use the phone's time zone, {s}.",
+ "@usesPhoneZone": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "vit": "VIT",
+ "vitality": "Vitality",
+ "wakeTime": "Wake time",
+ "wakingUp": "Waking up your companion...",
+ "walk": "Walk",
+ "walks": "Walks",
+ "importData": "Bring in a saved copy",
+ "importBody": "Choose a file made with Export my data. It is added to what is already here. Nothing is removed.",
+ "chooseFile": "Choose file",
+ "importDone": "Saved copy brought in",
+ "importFailed": "This file could not be read. Nothing was changed.",
+ "how2SubWeb": "Prayer times for your city",
+ "webLimits": "This version cannot send reminders or use Google backup. Your data stays in this app on this phone, so save a copy with Settings, Export my data.",
+ "water": "Water",
+ "waterAdded": "Added {n} ml",
+ "@waterAdded": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "waterDays": "Water days",
+ "waterOf": "{s} of {u}",
+ "@waterOf": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   }
+  }
+ },
+ "waterReminderBody": "A glass now keeps you going.",
+ "waterReminderTitle": "Time for water",
+ "wearTitle": "Wear the new title",
+ "week": "Week",
+ "weekdays": "Monday to Friday",
+ "weekly": "Weekly",
+ "weeklyChallenge": "Weekly challenge",
+ "weeklyQuests": "Weekly quests",
+ "weeklyStats": "Weekly statistics",
+ "weeklyStatsSub": "XP, focus and where time went",
+ "welcomeBody": "Plan your day, keep your prayers, study, train and rest. I will keep you company.",
+ "welcomeTitle": "Your day is an adventure",
+ "wentWell": "What went well",
+ "whatToSync": "What to sync",
+ "whereTime": "Where your time went",
+ "whoCreativity": "Maker",
+ "whoDiscipline": "Keeper",
+ "whoFocus": "Thinker",
+ "whoIntelligence": "Scholar",
+ "whoSocial": "Friend",
+ "whoStrength": "Fighter",
+ "whoVitality": "Explorer",
+ "widgetRefresh": "Your phone decides how often widgets refresh.",
+ "workOffline": "Work offline",
+ "workoutHint": "Push day, long walk",
+ "workoutLogged": "Workout logged",
+ "writeHere": "Write freely. Nobody else reads this.",
+ "writeReflection": "Write a reflection",
+ "xpByDay": "XP by day",
+ "xpOf": "{s} of {u} XP",
+ "@xpOf": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   }
+  }
+ },
+ "xpToLevel": "{n} XP to level {m}",
+ "@xpToLevel": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "m": {
+    "type": "int"
+   }
+  }
+ },
+ "xpToday": "XP today",
+ "youChoose": "You choose what reaches you",
+ "yourName": "Your name",
+ "yourStickers": "Your stickers",
+ "zeroMin": "0 min",
+ "type": "Type",
+ "emails": "Emails",
+ "emailsSub": "Your record and reminders, sent to your inbox",
+ "emailRecord": "What you achieved",
+ "emailRecordNote": "Sent at 08:00 the next morning, only when there is something to show.",
+ "emailReminders": "Email reminders",
+ "emailRemindersSub": "Quests, habits and training, at the times you set",
+ "emailsTo": "Sent to {s}",
+ "@emailsTo": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "emailsSignIn": "Turning one on asks you to sign in with Google.",
+ "emailsPrivacy": "Waiting emails are kept online until they are sent. Prayer and journal are never included.",
+ "emailsDelay": "Emails can arrive a few minutes late, up to 10 a day. On busy days some may not be sent, so keep notifications on for anything important. Changes count once this phone is online.",
+ "emailsNotConfigured": "Emails are not set up in this build. Notifications on this phone still work.",
+ "emailsFailed": "That did not work. Check your connection and try again.",
+ "mailDaySubject": "Your day: {s}",
+ "@mailDaySubject": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "mailWeekSubject": "Your week: {s} to {u}",
+ "@mailWeekSubject": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   },
+   "u": {
+    "type": "String"
+   }
+  }
+ },
+ "mailXp": "XP earned: {n}",
+ "@mailXp": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "mailQuests": "Quests finished: {n}",
+ "@mailQuests": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "mailWater": "Water: {s} L",
+ "@mailWater": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ },
+ "mailFocus": "Focus minutes: {n}",
+ "@mailFocus": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "mailTraining": "Training minutes: {n}",
+ "@mailTraining": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "mailBadges": "New badges: {s}",
+ "@mailBadges": {
+  "placeholders": {
+   "s": {
+    "type": "String"
+   }
+  }
+ }
+}

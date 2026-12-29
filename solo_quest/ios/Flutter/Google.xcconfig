@@ -1,0 +1,4 @@
+// Public OAuth identifiers from Google Cloud (see docs/SETUP.md). Not secrets.
+// Placeholders keep the build valid while Google is not connected.
+GOOGLE_IOS_CLIENT_ID = 723040120645-3k4cvln3bkjkb6nbg51uitdk807af4hj.apps.googleusercontent.com
+GOOGLE_REVERSED_CLIENT_ID = com.googleusercontent.apps.723040120645-3k4cvln3bkjkb6nbg51uitdk807af4hj

@@ -1,0 +1,35 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+    // Everything not listed here is denied.
+    match /users/{uid}/backup/{chunk} {
+      allow read, delete: if owner(uid);
+      allow create, update: if owner(uid)
+        && request.resource.data.keys().hasOnly(['json', 'at'])
+        && request.resource.data.json is string
+        && request.resource.data.json.size() < 1000000
+        && request.resource.data.at == request.time;
+    }
+    // Emails waiting to be sent. The sending script picks the recipient, never
+    // this document, so there is no field for an address.
+    match /users/{uid}/mail/{id} {
+      allow read, delete: if owner(uid);
+      allow create, update: if owner(uid) && mail(request.resource.data);
+    }
+    function mail(d) {
+      return d.keys().hasOnly(['at', 'kind', 'subject', 'lines', 'lang'])
+        && d.keys().hasAll(['at', 'kind', 'subject', 'lines', 'lang'])
+        && d.at is timestamp
+        && d.at > request.time - duration.value(1, 'h')
+        && d.at < request.time + duration.value(15, 'd')
+        && d.kind in ['reminder', 'record']
+        && d.subject is string && d.subject.size() <= 300
+        && d.lines is list && d.lines.size() <= 60
+        && d.lines.join('').size() <= 12000
+        && d.lang in ['en', 'ar'];
+    }
+  }
+}

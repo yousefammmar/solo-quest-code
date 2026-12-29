@@ -1,0 +1,47 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web-demo",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8787",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "solo_quest/build/web_demo"
+      ],
+      "port": 8787
+    },
+    {
+      "name": "web-app",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8788",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "solo_quest/build/web_app"
+      ],
+      "port": 8788
+    },
+    {
+      "name": "home-screen",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "8790",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "/private/tmp/claude-501/s/225027285810/scratchpad/site"
+      ],
+      "port": 8790
+    }
+  ]
+}

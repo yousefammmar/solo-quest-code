@@ -1,0 +1,1386 @@
+{
+  "ace": {
+    "sleeping": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        9,
+        16,
+        278,
+        256
+      ]
+    },
+    "waking_up": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        307,
+        5,
+        221,
+        270
+      ]
+    },
+    "happy": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        599,
+        13,
+        202,
+        262
+      ]
+    },
+    "excited": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        865,
+        7,
+        222,
+        266
+      ]
+    },
+    "studying": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        1146,
+        15,
+        226,
+        268
+      ]
+    },
+    "reading": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        44,
+        301,
+        207,
+        257
+      ]
+    },
+    "drinking_water": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        312,
+        293,
+        216,
+        266
+      ]
+    },
+    "running": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        565,
+        299,
+        255,
+        252
+      ]
+    },
+    "exercising": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        845,
+        300,
+        247,
+        259
+      ]
+    },
+    "eating": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        1143,
+        300,
+        219,
+        259
+      ]
+    },
+    "relaxing": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        15,
+        580,
+        267,
+        263
+      ]
+    },
+    "celebrating": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        311,
+        570,
+        227,
+        266
+      ]
+    },
+    "thinking": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        575,
+        577,
+        220,
+        259
+      ]
+    },
+    "encouraging": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        857,
+        575,
+        206,
+        261
+      ]
+    },
+    "on_task_card": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        1133,
+        574,
+        240,
+        261
+      ]
+    },
+    "peeking": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        23,
+        871,
+        236,
+        239
+      ]
+    },
+    "holding_clock": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        320,
+        855,
+        190,
+        261
+      ]
+    },
+    "holding_bottle": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        580,
+        856,
+        194,
+        260
+      ]
+    },
+    "holding_checklist": {
+      "sheet": "sheets/ace.png",
+      "rect": [
+        828,
+        856,
+        254,
+        260
+      ]
+    }
+  },
+  "garou": {
+    "sleeping": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        18,
+        10,
+        270,
+        263
+      ]
+    },
+    "waking_up": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        301,
+        6,
+        224,
+        269
+      ]
+    },
+    "happy": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        600,
+        8,
+        196,
+        268
+      ]
+    },
+    "excited": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        853,
+        8,
+        245,
+        265
+      ]
+    },
+    "studying": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        1145,
+        9,
+        218,
+        272
+      ]
+    },
+    "reading": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        48,
+        297,
+        191,
+        264
+      ]
+    },
+    "drinking_water": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        305,
+        292,
+        222,
+        270
+      ]
+    },
+    "running": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        566,
+        294,
+        260,
+        259
+      ]
+    },
+    "exercising": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        847,
+        292,
+        246,
+        270
+      ]
+    },
+    "eating": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        1142,
+        289,
+        213,
+        274
+      ]
+    },
+    "relaxing": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        19,
+        578,
+        259,
+        262
+      ]
+    },
+    "celebrating": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        306,
+        571,
+        229,
+        267
+      ]
+    },
+    "thinking": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        582,
+        577,
+        210,
+        261
+      ]
+    },
+    "encouraging": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        862,
+        576,
+        186,
+        261
+      ]
+    },
+    "on_task_card": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        1137,
+        571,
+        238,
+        266
+      ]
+    },
+    "peeking": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        22,
+        865,
+        238,
+        247
+      ]
+    },
+    "holding_clock": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        317,
+        849,
+        188,
+        266
+      ]
+    },
+    "holding_bottle": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        579,
+        849,
+        185,
+        266
+      ]
+    },
+    "holding_checklist": {
+      "sheet": "sheets/garou.png",
+      "rect": [
+        829,
+        851,
+        250,
+        264
+      ]
+    }
+  },
+  "goku": {
+    "sleeping": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        19,
+        22,
+        265,
+        243
+      ]
+    },
+    "waking_up": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        322,
+        9,
+        219,
+        258
+      ]
+    },
+    "happy": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        604,
+        10,
+        206,
+        258
+      ]
+    },
+    "excited": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        868,
+        5,
+        220,
+        261
+      ]
+    },
+    "studying": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        1150,
+        13,
+        231,
+        262
+      ]
+    },
+    "reading": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        40,
+        297,
+        224,
+        253
+      ]
+    },
+    "drinking_water": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        320,
+        291,
+        215,
+        260
+      ]
+    },
+    "running": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        579,
+        297,
+        233,
+        247
+      ]
+    },
+    "exercising": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        852,
+        293,
+        238,
+        257
+      ]
+    },
+    "eating": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        1153,
+        292,
+        226,
+        259
+      ]
+    },
+    "relaxing": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        31,
+        584,
+        243,
+        242
+      ]
+    },
+    "celebrating": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        319,
+        575,
+        216,
+        249
+      ]
+    },
+    "thinking": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        605,
+        578,
+        187,
+        246
+      ]
+    },
+    "encouraging": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        870,
+        571,
+        209,
+        257
+      ]
+    },
+    "on_task_card": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        1151,
+        567,
+        214,
+        257
+      ]
+    },
+    "peeking": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        27,
+        861,
+        250,
+        243
+      ]
+    },
+    "holding_clock": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        326,
+        848,
+        200,
+        262
+      ]
+    },
+    "holding_bottle": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        585,
+        849,
+        208,
+        260
+      ]
+    },
+    "holding_checklist": {
+      "sheet": "sheets/goku.png",
+      "rect": [
+        844,
+        847,
+        236,
+        264
+      ]
+    }
+  },
+  "jinwoo": {
+    "sleeping": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        16,
+        17,
+        268,
+        253
+      ]
+    },
+    "waking_up": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        312,
+        7,
+        216,
+        268
+      ]
+    },
+    "happy": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        607,
+        10,
+        194,
+        266
+      ]
+    },
+    "excited": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        865,
+        6,
+        223,
+        266
+      ]
+    },
+    "studying": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        1147,
+        6,
+        235,
+        275
+      ]
+    },
+    "reading": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        50,
+        293,
+        196,
+        265
+      ]
+    },
+    "drinking_water": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        314,
+        299,
+        220,
+        260
+      ]
+    },
+    "running": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        573,
+        296,
+        248,
+        255
+      ]
+    },
+    "exercising": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        848,
+        295,
+        243,
+        264
+      ]
+    },
+    "eating": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        1145,
+        299,
+        224,
+        259
+      ]
+    },
+    "relaxing": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        18,
+        579,
+        261,
+        260
+      ]
+    },
+    "celebrating": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        312,
+        570,
+        224,
+        266
+      ]
+    },
+    "thinking": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        591,
+        578,
+        204,
+        258
+      ]
+    },
+    "encouraging": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        864,
+        577,
+        191,
+        260
+      ]
+    },
+    "on_task_card": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        1145,
+        568,
+        227,
+        265
+      ]
+    },
+    "peeking": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        26,
+        861,
+        235,
+        249
+      ]
+    },
+    "holding_clock": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        331,
+        854,
+        177,
+        262
+      ]
+    },
+    "holding_bottle": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        591,
+        855,
+        172,
+        261
+      ]
+    },
+    "holding_checklist": {
+      "sheet": "sheets/jinwoo.png",
+      "rect": [
+        840,
+        853,
+        240,
+        263
+      ]
+    }
+  },
+  "luffy": {
+    "sleeping": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        25,
+        35,
+        261,
+        218
+      ]
+    },
+    "waking_up": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        328,
+        13,
+        220,
+        254
+      ]
+    },
+    "happy": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        606,
+        11,
+        192,
+        257
+      ]
+    },
+    "excited": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        854,
+        10,
+        249,
+        254
+      ]
+    },
+    "studying": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        1140,
+        12,
+        233,
+        256
+      ]
+    },
+    "reading": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        44,
+        290,
+        202,
+        258
+      ]
+    },
+    "drinking_water": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        322,
+        291,
+        209,
+        257
+      ]
+    },
+    "running": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        593,
+        290,
+        231,
+        251
+      ]
+    },
+    "exercising": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        864,
+        287,
+        218,
+        261
+      ]
+    },
+    "eating": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        1135,
+        289,
+        219,
+        259
+      ]
+    },
+    "relaxing": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        18,
+        573,
+        258,
+        252
+      ]
+    },
+    "celebrating": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        309,
+        568,
+        237,
+        260
+      ]
+    },
+    "thinking": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        591,
+        573,
+        212,
+        255
+      ]
+    },
+    "encouraging": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        866,
+        569,
+        197,
+        259
+      ]
+    },
+    "on_task_card": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        1130,
+        566,
+        225,
+        255
+      ]
+    },
+    "peeking": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        30,
+        854,
+        232,
+        247
+      ]
+    },
+    "holding_clock": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        327,
+        847,
+        185,
+        265
+      ]
+    },
+    "holding_bottle": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        592,
+        849,
+        185,
+        263
+      ]
+    },
+    "holding_checklist": {
+      "sheet": "sheets/luffy.png",
+      "rect": [
+        848,
+        849,
+        234,
+        263
+      ]
+    }
+  },
+  "personal": {
+    "sleeping": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        16,
+        41,
+        388,
+        342
+      ]
+    },
+    "waking_up": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        440,
+        13,
+        295,
+        373
+      ]
+    },
+    "happy": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        830,
+        10,
+        302,
+        377
+      ]
+    },
+    "excited": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        1208,
+        10,
+        318,
+        370
+      ]
+    },
+    "studying": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        1610,
+        14,
+        307,
+        373
+      ]
+    },
+    "reading": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        78,
+        407,
+        242,
+        376
+      ]
+    },
+    "drinking_water": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        452,
+        404,
+        276,
+        377
+      ]
+    },
+    "running": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        812,
+        408,
+        330,
+        368
+      ]
+    },
+    "exercising": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        1206,
+        402,
+        311,
+        379
+      ]
+    },
+    "eating": {
+      "sheet": "sheets/personal_a.png",
+      "rect": [
+        1611,
+        407,
+        281,
+        375
+      ]
+    },
+    "relaxing": {
+      "sheet": "sheets/personal_b.png",
+      "rect": [
+        55,
+        24,
+        368,
+        385
+      ]
+    },
+    "celebrating": {
+      "sheet": "sheets/personal_b.png",
+      "rect": [
+        455,
+        10,
+        339,
+        403
+      ]
+    },
+    "thinking": {
+      "sheet": "sheets/personal_b.png",
+      "rect": [
+        878,
+        11,
+        286,
+        401
+      ]
+    },
+    "encouraging": {
+      "sheet": "sheets/personal_b.png",
+      "rect": [
+        64,
+        423,
+        292,
+        419
+      ]
+    },
+    "on_task_card": {
+      "sheet": "sheets/personal_b.png",
+      "rect": [
+        446,
+        424,
+        341,
+        416
+      ]
+    },
+    "peeking": {
+      "sheet": "sheets/personal_b.png",
+      "rect": [
+        839,
+        470,
+        352,
+        364
+      ]
+    },
+    "holding_clock": {
+      "sheet": "sheets/personal_b.png",
+      "rect": [
+        108,
+        848,
+        248,
+        402
+      ]
+    },
+    "holding_bottle": {
+      "sheet": "sheets/personal_b.png",
+      "rect": [
+        504,
+        846,
+        229,
+        404
+      ]
+    },
+    "holding_checklist": {
+      "sheet": "sheets/personal_b.png",
+      "rect": [
+        868,
+        847,
+        323,
+        403
+      ]
+    }
+  },
+  "vegeta": {
+    "sleeping": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        18,
+        36,
+        276,
+        236
+      ]
+    },
+    "waking_up": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        320,
+        11,
+        222,
+        263
+      ]
+    },
+    "happy": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        604,
+        4,
+        191,
+        271
+      ]
+    },
+    "excited": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        846,
+        5,
+        234,
+        271
+      ]
+    },
+    "studying": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        1134,
+        13,
+        224,
+        267
+      ]
+    },
+    "reading": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        63,
+        291,
+        163,
+        262
+      ]
+    },
+    "drinking_water": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        311,
+        290,
+        206,
+        262
+      ]
+    },
+    "running": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        592,
+        295,
+        211,
+        254
+      ]
+    },
+    "exercising": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        848,
+        291,
+        233,
+        262
+      ]
+    },
+    "eating": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        1140,
+        290,
+        192,
+        265
+      ]
+    },
+    "relaxing": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        26,
+        583,
+        241,
+        252
+      ]
+    },
+    "celebrating": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        302,
+        575,
+        228,
+        253
+      ]
+    },
+    "thinking": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        594,
+        579,
+        197,
+        248
+      ]
+    },
+    "encouraging": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        852,
+        566,
+        186,
+        263
+      ]
+    },
+    "on_task_card": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        1126,
+        567,
+        227,
+        260
+      ]
+    },
+    "peeking": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        25,
+        844,
+        246,
+        266
+      ]
+    },
+    "holding_clock": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        330,
+        844,
+        157,
+        271
+      ]
+    },
+    "holding_bottle": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        590,
+        844,
+        160,
+        270
+      ]
+    },
+    "holding_checklist": {
+      "sheet": "sheets/vegeta.png",
+      "rect": [
+        844,
+        847,
+        204,
+        269
+      ]
+    }
+  },
+  "zoro": {
+    "sleeping": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        26,
+        20,
+        255,
+        249
+      ]
+    },
+    "waking_up": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        317,
+        18,
+        213,
+        254
+      ]
+    },
+    "happy": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        605,
+        21,
+        193,
+        252
+      ]
+    },
+    "excited": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        863,
+        15,
+        223,
+        255
+      ]
+    },
+    "studying": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        1152,
+        23,
+        213,
+        255
+      ]
+    },
+    "reading": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        49,
+        307,
+        173,
+        250
+      ]
+    },
+    "drinking_water": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        313,
+        305,
+        197,
+        256
+      ]
+    },
+    "running": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        580,
+        307,
+        234,
+        247
+      ]
+    },
+    "exercising": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        850,
+        302,
+        236,
+        259
+      ]
+    },
+    "eating": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        1145,
+        305,
+        194,
+        252
+      ]
+    },
+    "relaxing": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        30,
+        584,
+        244,
+        245
+      ]
+    },
+    "celebrating": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        314,
+        576,
+        217,
+        252
+      ]
+    },
+    "thinking": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        602,
+        579,
+        191,
+        250
+      ]
+    },
+    "encouraging": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        867,
+        586,
+        166,
+        243
+      ]
+    },
+    "on_task_card": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        1149,
+        574,
+        217,
+        252
+      ]
+    },
+    "peeking": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        24,
+        873,
+        239,
+        232
+      ]
+    },
+    "holding_clock": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        335,
+        858,
+        168,
+        255
+      ]
+    },
+    "holding_bottle": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        601,
+        857,
+        159,
+        256
+      ]
+    },
+    "holding_checklist": {
+      "sheet": "sheets/zoro.png",
+      "rect": [
+        848,
+        858,
+        226,
+        255
+      ]
+    }
+  }
+}
